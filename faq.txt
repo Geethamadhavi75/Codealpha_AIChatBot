@@ -1,0 +1,5 @@
+what is java=Java is an object-oriented programming language.
+what is ai=AI stands for Artificial Intelligence.
+who are you=I am an AI chatbot created using Java.
+what is oop=OOP means Object Oriented Programming.
+what is nlp=NLP means Natural Language Processing.
